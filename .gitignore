@@ -1,0 +1,56 @@
+# ==============================================================================
+# .gitignore - CONFIGURACIÓN DE FILTROS DE CONTROL DE VERSIONES (GIT)
+# Proyecto: Dashboard Full-Stack de Analítica de Checkout
+# ==============================================================================
+
+# 1. DEPENDENCIAS (Nunca subir dependencias locales)
+node_modules/
+**/node_modules/
+package-lock.json
+**/package-lock.json
+
+# 2. COMPILADOS Y BUILD OUTPUTS (Generados dinámicamente)
+dist/
+**/dist/
+build/
+**/build/
+.vite/
+**/.vite/
+
+# 3. ARCHIVOS DE CONFIGURACIÓN LOCAL Y SECRETOS
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env*
+
+# 4. SISTEMAS OPERATIVOS Y ARCHIVOS DE SISTEMA
+.DS_Store
+.DS_Store?
+**/._*
+**/.DS_Store
+__MACOSX/
+**/Thumbs.db
+**/ehthumbs.db
+
+# 5. LOGS Y ARCHIVOS DE TEMPORALES/ERRORES
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+.npm/
+**/logs/
+
+# 6. CONFIGURACIONES DE EDITORES DE CÓDIGO (IDE)
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

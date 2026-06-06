@@ -1,0 +1,25 @@
+{
+  "name": "reporte-checkout-fullstack",
+  "version": "1.0.0",
+  "description": "Aplicación Web Full-Stack para el procesamiento dinámico y visualización de logs de Checkout de Liverpool Digital",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently --kill-others -n \"API,SPA\" -c \"emerald,cyan\" \"npm run start:server\" \"npm run start:client\"",
+    "start:server": "npm start --prefix server",
+    "start:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "checkout",
+    "edd",
+    "fullstack",
+    "react",
+    "express",
+    "vite"
+  ],
+  "author": "Gemini CLI"
+}

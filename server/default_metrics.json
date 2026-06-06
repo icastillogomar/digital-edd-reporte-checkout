@@ -1,0 +1,1609 @@
+{
+  "summary": {
+    "total_logs": 10000,
+    "total_tracked_requests_in_log": 6609,
+    "checkout_requests_received": 6608,
+    "checkout_requests_with_warnings": 329,
+    "checkout_requests_without_warnings": 6279,
+    "checkout_success_rate_percentage": 95.02,
+    "clusters": {
+      "crp-pro-fee-01-gke": 10000
+    },
+    "namespaces": {
+      "liverpool": 10000
+    }
+  },
+  "severities": {
+    "WARNING": 3215,
+    "INFO": 6608,
+    "ERROR": 177
+  },
+  "events": {
+    "validation.edd.duplicateSkuAndOfferId": 1529,
+    "checkout.request.received": 6608,
+    "validation.edd.offerIdForbidden": 1674,
+    "soms.service.redis.error": 177,
+    "validation.edd.fulfillmentNotAllowed": 12
+  },
+  "pods": {
+    "digital-edd-lp-checkout-app-5ccdf58c57-mzxwj": 1072,
+    "digital-edd-lp-checkout-app-5ccdf58c57-s5cgf": 1094,
+    "digital-edd-lp-checkout-app-5ccdf58c57-v7jm8": 933,
+    "digital-edd-lp-checkout-app-5ccdf58c57-mqz4w": 808,
+    "digital-edd-lp-checkout-app-5ccdf58c57-27pfb": 1045,
+    "digital-edd-lp-checkout-app-5ccdf58c57-rqf7g": 1097,
+    "digital-edd-lp-checkout-app-5ccdf58c57-tnj8t": 1135,
+    "digital-edd-lp-checkout-app-5ccdf58c57-6264v": 867,
+    "digital-edd-lp-checkout-app-5ccdf58c57-xvkqk": 972,
+    "digital-edd-lp-checkout-app-5ccdf58c57-fl457": 977
+  },
+  "pod_metrics": {
+    "digital-edd-lp-checkout-app-5ccdf58c57-mzxwj": {
+      "total": 1072,
+      "INFO": 719,
+      "WARNING": 344,
+      "ERROR": 9
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-s5cgf": {
+      "total": 1094,
+      "INFO": 732,
+      "WARNING": 353,
+      "ERROR": 9
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-v7jm8": {
+      "total": 933,
+      "INFO": 696,
+      "WARNING": 229,
+      "ERROR": 8
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-mqz4w": {
+      "total": 808,
+      "INFO": 632,
+      "WARNING": 170,
+      "ERROR": 6
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-27pfb": {
+      "total": 1045,
+      "INFO": 623,
+      "WARNING": 393,
+      "ERROR": 29
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-rqf7g": {
+      "total": 1097,
+      "INFO": 647,
+      "WARNING": 398,
+      "ERROR": 52
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-tnj8t": {
+      "total": 1135,
+      "INFO": 632,
+      "WARNING": 481,
+      "ERROR": 22
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-6264v": {
+      "total": 867,
+      "INFO": 601,
+      "WARNING": 257,
+      "ERROR": 9
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-xvkqk": {
+      "total": 972,
+      "INFO": 700,
+      "WARNING": 259,
+      "ERROR": 13
+    },
+    "digital-edd-lp-checkout-app-5ccdf58c57-fl457": {
+      "total": 977,
+      "INFO": 626,
+      "WARNING": 331,
+      "ERROR": 20
+    }
+  },
+  "payload_breakdowns": {
+    "brands": {
+      "LP": 6607,
+      "DCK": 1
+    },
+    "channels": {
+      "WEB": 2127,
+      "APP": 4481
+    },
+    "page_names": {
+      "CART": 3592,
+      "OPC": 3016
+    },
+    "fulfillment_types": {
+      "Liverpool_CNC_PICK_PACK": 2375,
+      "Fulfillment_Type_Liverpool": 4233
+    },
+    "countries": {
+      "MX": 6608
+    },
+    "product_types": {
+      "MKPSL": 3187,
+      "SL": 13683,
+      "BT": 1087,
+      "MKPBT": 96
+    }
+  },
+  "error_rankings": {
+    "top_duplicate_sku_keys": {
+      "1186405141_1113025764": 24,
+      "1186405010_1113014963": 24,
+      "1186405010_1113025763": 24,
+      "1186405010_1113144153": 24,
+      "1186404994_1113025766": 24,
+      "1186404994_1113014971": 24,
+      "1186404510_1113422890": 24,
+      "1186404510_1113536626": 24,
+      "1186404986_1113025761": 24,
+      "1186404986_1113060588": 24,
+      "1108720235_1111906344": 12,
+      "1180155534_1113430987": 12,
+      "1193812461_1113536975": 10,
+      "1184758462_1112993198": 10,
+      "1155161643_1111323182": 8
+    },
+    "top_forbidden_offers": {
+      "Offer 1111906344 (Type: SL)": 24,
+      "Offer 1113430987 (Type: SL)": 24,
+      "Offer 1113030900 (Type: SL)": 16,
+      "Offer 1113025764 (Type: BT)": 12,
+      "Offer 1113014963 (Type: BT)": 12,
+      "Offer 1113025763 (Type: BT)": 12,
+      "Offer 1113144153 (Type: BT)": 12,
+      "Offer 1113025766 (Type: BT)": 12,
+      "Offer 1113014971 (Type: BT)": 12,
+      "Offer 1113422890 (Type: BT)": 12,
+      "Offer 1113536626 (Type: BT)": 12,
+      "Offer 1113025761 (Type: BT)": 12,
+      "Offer 1113060588 (Type: BT)": 12,
+      "Offer 1113025764 (Type: SL)": 12,
+      "Offer 1113014963 (Type: SL)": 12
+    },
+    "top_forbidden_skus": {
+      "1186405010": 72,
+      "1186404994": 48,
+      "1186404510": 48,
+      "1186404986": 48,
+      "1188233631": 28,
+      "1108720235": 24,
+      "1180155534": 24,
+      "1186405141": 24,
+      "1174715374": 24,
+      "1151394651": 20,
+      "1177958961": 18,
+      "1145665252": 16,
+      "1174715242": 16,
+      "1174715358": 16,
+      "1174715391": 16
+    },
+    "top_sku_requested": {
+      "1186405010": 144,
+      "1138633647": 116,
+      "1183858188": 102,
+      "1186404994": 96,
+      "1186404510": 96,
+      "1186404986": 96,
+      "1155508112": 79,
+      "1185521474": 75,
+      "1108379398": 69,
+      "1167438721": 65,
+      "1175196613": 63,
+      "1179199374": 59,
+      "1188233631": 58,
+      "1183456179": 58,
+      "1165277224": 53
+    }
+  },
+  "time_series_minute": {
+    "2026-06-06T14:43": {
+      "total": 85,
+      "INFO": 22,
+      "WARNING": 63,
+      "ERROR": 0
+    },
+    "2026-06-06T14:44": {
+      "total": 535,
+      "INFO": 403,
+      "WARNING": 132,
+      "ERROR": 0
+    },
+    "2026-06-06T14:45": {
+      "total": 381,
+      "INFO": 294,
+      "WARNING": 86,
+      "ERROR": 1
+    },
+    "2026-06-06T14:46": {
+      "total": 389,
+      "INFO": 325,
+      "WARNING": 60,
+      "ERROR": 4
+    },
+    "2026-06-06T14:47": {
+      "total": 526,
+      "INFO": 294,
+      "WARNING": 228,
+      "ERROR": 4
+    },
+    "2026-06-06T14:48": {
+      "total": 475,
+      "INFO": 343,
+      "WARNING": 127,
+      "ERROR": 5
+    },
+    "2026-06-06T14:49": {
+      "total": 349,
+      "INFO": 274,
+      "WARNING": 75,
+      "ERROR": 0
+    },
+    "2026-06-06T14:50": {
+      "total": 328,
+      "INFO": 319,
+      "WARNING": 8,
+      "ERROR": 1
+    },
+    "2026-06-06T14:51": {
+      "total": 459,
+      "INFO": 309,
+      "WARNING": 136,
+      "ERROR": 14
+    },
+    "2026-06-06T14:52": {
+      "total": 452,
+      "INFO": 310,
+      "WARNING": 142,
+      "ERROR": 0
+    },
+    "2026-06-06T14:53": {
+      "total": 581,
+      "INFO": 355,
+      "WARNING": 226,
+      "ERROR": 0
+    },
+    "2026-06-06T14:54": {
+      "total": 551,
+      "INFO": 363,
+      "WARNING": 188,
+      "ERROR": 0
+    },
+    "2026-06-06T14:55": {
+      "total": 523,
+      "INFO": 352,
+      "WARNING": 165,
+      "ERROR": 6
+    },
+    "2026-06-06T14:56": {
+      "total": 703,
+      "INFO": 370,
+      "WARNING": 313,
+      "ERROR": 20
+    },
+    "2026-06-06T14:57": {
+      "total": 527,
+      "INFO": 293,
+      "WARNING": 216,
+      "ERROR": 18
+    },
+    "2026-06-06T14:58": {
+      "total": 684,
+      "INFO": 400,
+      "WARNING": 262,
+      "ERROR": 22
+    },
+    "2026-06-06T14:59": {
+      "total": 482,
+      "INFO": 330,
+      "WARNING": 128,
+      "ERROR": 24
+    },
+    "2026-06-06T15:00": {
+      "total": 393,
+      "INFO": 271,
+      "WARNING": 116,
+      "ERROR": 6
+    },
+    "2026-06-06T15:01": {
+      "total": 790,
+      "INFO": 420,
+      "WARNING": 332,
+      "ERROR": 38
+    },
+    "2026-06-06T15:02": {
+      "total": 559,
+      "INFO": 381,
+      "WARNING": 168,
+      "ERROR": 10
+    },
+    "2026-06-06T15:03": {
+      "total": 228,
+      "INFO": 180,
+      "WARNING": 44,
+      "ERROR": 4
+    }
+  },
+  "sample_requests_with_issues": [
+    {
+      "requestId": "f9dd5a77-d606-4903-b6d1-3aa265b2380f",
+      "timestamp": "2026-06-06T14:43:57.468084418Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mzxwj",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "01460",
+        "country": "MX",
+        "edd_count": 10
+      },
+      "warning_count": 10,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428277",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1113243033"
+          },
+          "timestamp": "2026-06-06T14:43:57.470027464Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113243032",
+            "productType": "SL",
+            "sku": "1187428242",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:43:57.470062405Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428285",
+            "offerId": "1113243034",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:43:57.470069014Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428251",
+            "qty": 1,
+            "offerId": "1113243030",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:43:57.470074315Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428269",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1113243031"
+          },
+          "timestamp": "2026-06-06T14:43:57.470080233Z"
+        }
+      ]
+    },
+    {
+      "requestId": "0b5f3569-a392-4a4f-9f1c-e73beac32812",
+      "timestamp": "2026-06-06T14:43:57.484533742Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-s5cgf",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "01460",
+        "country": "MX",
+        "edd_count": 10
+      },
+      "warning_count": 10,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428277",
+            "qty": 1,
+            "offerId": "1113243033",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:43:57.485440261Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428242",
+            "qty": 1,
+            "offerId": "1113243032",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:43:57.485476200Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428285",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1113243034"
+          },
+          "timestamp": "2026-06-06T14:43:57.485486358Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "BT",
+            "offerId": "1113243030",
+            "qty": 1,
+            "sku": "1187428251"
+          },
+          "timestamp": "2026-06-06T14:43:57.485492318Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113243031",
+            "productType": "BT",
+            "sku": "1187428269",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:43:57.485497947Z"
+        }
+      ]
+    },
+    {
+      "requestId": "87d5b9e1-e272-48d3-8465-19470c2a42fb",
+      "timestamp": "2026-06-06T14:43:58.812387504Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mzxwj",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "11529",
+        "country": "MX",
+        "edd_count": 22
+      },
+      "warning_count": 33,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113383151",
+            "qty": 1,
+            "sku": "1182099712"
+          },
+          "timestamp": "2026-06-06T14:43:58.813034927Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113383151",
+            "productType": "SL",
+            "sku": "1182099712",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:43:58.813061262Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113383152",
+            "sku": "1182100338",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:43:58.813066550Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113383152",
+            "productType": "SL",
+            "qty": 1,
+            "sku": "1182100338"
+          },
+          "timestamp": "2026-06-06T14:43:58.813070681Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1182100354",
+            "productType": "SL",
+            "offerId": "1113383153"
+          },
+          "timestamp": "2026-06-06T14:43:58.813079029Z"
+        }
+      ]
+    },
+    {
+      "requestId": "78daee05-e34b-41bf-a68a-79d7b50e3f88",
+      "timestamp": "2026-06-06T14:44:01.706500546Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-s5cgf",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155161643",
+            "qty": 1,
+            "offerId": "1111323182",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:01.707027169Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1111323170",
+            "productType": "SL",
+            "sku": "1155161660",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:01.707057099Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1155161651",
+            "productType": "SL",
+            "offerId": "1111323113"
+          },
+          "timestamp": "2026-06-06T14:44:01.707133329Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161643_1111323182"
+          },
+          "timestamp": "2026-06-06T14:44:01.707179688Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161660_1111323170"
+          },
+          "timestamp": "2026-06-06T14:44:01.707184686Z"
+        }
+      ]
+    },
+    {
+      "requestId": "9a4f11e6-a517-463d-b0f6-c7a47778bcf4",
+      "timestamp": "2026-06-06T14:44:01.765521192Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mzxwj",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "BT",
+            "offerId": "1111323182",
+            "sku": "1155161643",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:01.765981968Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155161660",
+            "qty": 1,
+            "offerId": "1111323170",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:44:01.766011301Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1155161651",
+            "productType": "BT",
+            "offerId": "1111323113"
+          },
+          "timestamp": "2026-06-06T14:44:01.766046407Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161643_1111323182"
+          },
+          "timestamp": "2026-06-06T14:44:01.766053623Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161660_1111323170"
+          },
+          "timestamp": "2026-06-06T14:44:01.766059641Z"
+        }
+      ]
+    },
+    {
+      "requestId": "9ecf264d-22f6-480d-b0ca-a8b4707a76ed",
+      "timestamp": "2026-06-06T14:44:02.671080641Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mqz4w",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "01460",
+        "country": "MX",
+        "edd_count": 10
+      },
+      "warning_count": 10,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428277",
+            "productType": "BT",
+            "offerId": "1113243033"
+          },
+          "timestamp": "2026-06-06T14:44:02.671681651Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1187428242",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1113243032"
+          },
+          "timestamp": "2026-06-06T14:44:02.673610801Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "BT",
+            "offerId": "1113243034",
+            "qty": 1,
+            "sku": "1187428285"
+          },
+          "timestamp": "2026-06-06T14:44:02.673699731Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428251",
+            "productType": "BT",
+            "offerId": "1113243030"
+          },
+          "timestamp": "2026-06-06T14:44:02.673707011Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428269",
+            "productType": "BT",
+            "offerId": "1113243031"
+          },
+          "timestamp": "2026-06-06T14:44:02.673711491Z"
+        }
+      ]
+    },
+    {
+      "requestId": "b0310417-b76a-4745-a16e-b8ac0b64bf60",
+      "timestamp": "2026-06-06T14:44:02.703984406Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-xvkqk",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "01460",
+        "country": "MX",
+        "edd_count": 10
+      },
+      "warning_count": 10,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428277",
+            "productType": "SL",
+            "offerId": "1113243033"
+          },
+          "timestamp": "2026-06-06T14:44:02.704347551Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113243032",
+            "qty": 1,
+            "sku": "1187428242"
+          },
+          "timestamp": "2026-06-06T14:44:02.704374445Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428285",
+            "offerId": "1113243034",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:02.704385862Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113243030",
+            "productType": "SL",
+            "sku": "1187428251",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:02.704404925Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1187428269",
+            "productType": "SL",
+            "offerId": "1113243031"
+          },
+          "timestamp": "2026-06-06T14:44:02.704547613Z"
+        }
+      ]
+    },
+    {
+      "requestId": "36504a3e-bf8d-4a0b-8654-59d175e903ab",
+      "timestamp": "2026-06-06T14:44:07.381564139Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-s5cgf",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1155161643",
+            "offerId": "1111323182",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:44:07.381685531Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155161660",
+            "qty": 1,
+            "offerId": "1111323170",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:44:07.381711962Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1155161651",
+            "offerId": "1111323113",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:44:07.381716347Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161643_1111323182"
+          },
+          "timestamp": "2026-06-06T14:44:07.381878488Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161660_1111323170"
+          },
+          "timestamp": "2026-06-06T14:44:07.381893500Z"
+        }
+      ]
+    },
+    {
+      "requestId": "615999d9-d26e-4554-b37e-bb46ec4ec401",
+      "timestamp": "2026-06-06T14:44:07.498594144Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-xvkqk",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1111323182",
+            "sku": "1155161643",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:07.498998802Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155161660",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1111323170"
+          },
+          "timestamp": "2026-06-06T14:44:07.499021968Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1111323113",
+            "productType": "SL",
+            "sku": "1155161651",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:07.499030159Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161643_1111323182"
+          },
+          "timestamp": "2026-06-06T14:44:07.499048352Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155161660_1111323170"
+          },
+          "timestamp": "2026-06-06T14:44:07.499054842Z"
+        }
+      ]
+    },
+    {
+      "requestId": "03715528-aaa2-4c16-9b82-185293ef1ac7",
+      "timestamp": "2026-06-06T14:44:20.184194733Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-fl457",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "57500",
+        "country": "MX",
+        "edd_count": 8
+      },
+      "warning_count": 8,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1112897738",
+            "sku": "1183187534",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:20.184561603Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1112897736",
+            "sku": "1183187577",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:20.184600803Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1112897737",
+            "qty": 1,
+            "sku": "1183187542"
+          },
+          "timestamp": "2026-06-06T14:44:20.184780062Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1183187551",
+            "qty": 1,
+            "offerId": "1112897735",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:20.184791642Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1183187534_1112897738"
+          },
+          "timestamp": "2026-06-06T14:44:20.184797122Z"
+        }
+      ]
+    },
+    {
+      "requestId": "79fe00c6-a35c-46ba-aa59-63c843a1129d",
+      "timestamp": "2026-06-06T14:44:20.249530911Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-fl457",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "57500",
+        "country": "MX",
+        "edd_count": 8
+      },
+      "warning_count": 8,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1112897738",
+            "productType": "BT",
+            "qty": 1,
+            "sku": "1183187534"
+          },
+          "timestamp": "2026-06-06T14:44:20.249805331Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "BT",
+            "offerId": "1112897736",
+            "sku": "1183187577",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:20.249819021Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1183187542",
+            "productType": "BT",
+            "offerId": "1112897737"
+          },
+          "timestamp": "2026-06-06T14:44:20.249825021Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "BT",
+            "offerId": "1112897735",
+            "qty": 1,
+            "sku": "1183187551"
+          },
+          "timestamp": "2026-06-06T14:44:20.249835841Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1183187534_1112897738"
+          },
+          "timestamp": "2026-06-06T14:44:20.249900471Z"
+        }
+      ]
+    },
+    {
+      "requestId": "11a4a196-9df2-4229-81c8-4d86b1b3babe",
+      "timestamp": "2026-06-06T14:44:38.989705412Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mzxwj",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159380",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:38.989888189Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159363",
+            "qty": 1,
+            "offerId": "1111323199",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:38.989896810Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1111323205",
+            "productType": "SL",
+            "sku": "1155159398",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:38.989902079Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159380_1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:38.989916294Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159363_1111323199"
+          },
+          "timestamp": "2026-06-06T14:44:38.989921630Z"
+        }
+      ]
+    },
+    {
+      "requestId": "b3e01a8c-81d8-4fd9-bfac-3bd1b69c0316",
+      "timestamp": "2026-06-06T14:44:38.997443325Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-tnj8t",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159380",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:38.997725075Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159363",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1111323199"
+          },
+          "timestamp": "2026-06-06T14:44:38.997738095Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159398",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1111323205"
+          },
+          "timestamp": "2026-06-06T14:44:38.997760475Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159380_1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:38.997813815Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159363_1111323199"
+          },
+          "timestamp": "2026-06-06T14:44:38.997842165Z"
+        }
+      ]
+    },
+    {
+      "requestId": "428f1137-524b-4fbb-8733-682bbb892022",
+      "timestamp": "2026-06-06T14:44:42.821062877Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-rqf7g",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159380",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:42.821256956Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1155159363",
+            "offerId": "1111323199",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:42.821273736Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1111323205",
+            "qty": 1,
+            "sku": "1155159398"
+          },
+          "timestamp": "2026-06-06T14:44:42.821279567Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159380_1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:42.821285396Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159363_1111323199"
+          },
+          "timestamp": "2026-06-06T14:44:42.821290056Z"
+        }
+      ]
+    },
+    {
+      "requestId": "e9c2bfdb-4313-4790-87d6-966439af6b22",
+      "timestamp": "2026-06-06T14:44:42.859952942Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mqz4w",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "86550",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159380",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:42.861158121Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1155159363",
+            "qty": 1,
+            "productType": "BT",
+            "offerId": "1111323199"
+          },
+          "timestamp": "2026-06-06T14:44:42.861186721Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1111323205",
+            "productType": "BT",
+            "sku": "1155159398",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:42.861190932Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159380_1111323136"
+          },
+          "timestamp": "2026-06-06T14:44:42.861195321Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1155159363_1111323199"
+          },
+          "timestamp": "2026-06-06T14:44:42.861198361Z"
+        }
+      ]
+    },
+    {
+      "requestId": "c2f8fa1c-b429-4bce-95f2-d44438fc74ff",
+      "timestamp": "2026-06-06T14:44:54.105553971Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-fl457",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "11529",
+        "country": "MX",
+        "edd_count": 8
+      },
+      "warning_count": 12,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1180392439",
+            "productType": "SL",
+            "offerId": "1113383008"
+          },
+          "timestamp": "2026-06-06T14:44:54.105803821Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1180392439",
+            "qty": 1,
+            "offerId": "1113383008",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:54.105816591Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113383009",
+            "productType": "SL",
+            "qty": 1,
+            "sku": "1180392455"
+          },
+          "timestamp": "2026-06-06T14:44:54.105822721Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1180392455",
+            "qty": 1,
+            "offerId": "1113383009",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:54.105828491Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1180392463",
+            "offerId": "1113383010",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:54.105855551Z"
+        }
+      ]
+    },
+    {
+      "requestId": "be485e17-7870-41c5-8792-1bd5b5eb901e",
+      "timestamp": "2026-06-06T14:44:54.149223066Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-rqf7g",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "11529",
+        "country": "MX",
+        "edd_count": 8
+      },
+      "warning_count": 12,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1180392439",
+            "offerId": "1113383008",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:54.149434216Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1180392439",
+            "offerId": "1113383008",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:54.149480966Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113383009",
+            "productType": "SL",
+            "qty": 1,
+            "sku": "1180392455"
+          },
+          "timestamp": "2026-06-06T14:44:54.149488426Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1180392455",
+            "productType": "SL",
+            "offerId": "1113383009"
+          },
+          "timestamp": "2026-06-06T14:44:54.149493856Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113383010",
+            "qty": 1,
+            "sku": "1180392463"
+          },
+          "timestamp": "2026-06-06T14:44:54.149499316Z"
+        }
+      ]
+    },
+    {
+      "requestId": "4a5e5a18-93d4-48fd-a100-d2a0df99dea5",
+      "timestamp": "2026-06-06T14:44:55.687275562Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-27pfb",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Liverpool_CNC_PICK_PACK",
+        "zipCode": "11529",
+        "country": "MX",
+        "edd_count": 8
+      },
+      "warning_count": 12,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113397123",
+            "sku": "1181668799",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:55.687552902Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1181668799",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1113397123"
+          },
+          "timestamp": "2026-06-06T14:44:55.687572902Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1181806822",
+            "productType": "SL",
+            "offerId": "1113397124"
+          },
+          "timestamp": "2026-06-06T14:44:55.687579122Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1181806822",
+            "productType": "SL",
+            "offerId": "1113397124"
+          },
+          "timestamp": "2026-06-06T14:44:55.687585191Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113397125",
+            "sku": "1181806849",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:55.687589311Z"
+        }
+      ]
+    },
+    {
+      "requestId": "1a75924d-1096-417c-9ab1-246b4d202030",
+      "timestamp": "2026-06-06T14:44:55.694586276Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-tnj8t",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "11529",
+        "country": "MX",
+        "edd_count": 8
+      },
+      "warning_count": 12,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1181668799",
+            "qty": 1,
+            "offerId": "1113397123",
+            "productType": "SL"
+          },
+          "timestamp": "2026-06-06T14:44:55.694936567Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113397123",
+            "sku": "1181668799",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:55.694984756Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "sku": "1181806822",
+            "qty": 1,
+            "productType": "SL",
+            "offerId": "1113397124"
+          },
+          "timestamp": "2026-06-06T14:44:55.694991907Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113397124",
+            "productType": "SL",
+            "qty": 1,
+            "sku": "1181806822"
+          },
+          "timestamp": "2026-06-06T14:44:55.695002127Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "SL",
+            "offerId": "1113397125",
+            "sku": "1181806849",
+            "qty": 1
+          },
+          "timestamp": "2026-06-06T14:44:55.695007836Z"
+        }
+      ]
+    },
+    {
+      "requestId": "1c45b63a-2d3f-4d53-af5b-c04c3f4254b5",
+      "timestamp": "2026-06-06T14:45:02.568482737Z",
+      "pod": "digital-edd-lp-checkout-app-5ccdf58c57-mqz4w",
+      "metadata": {
+        "brand": "LP",
+        "channel": "WEB",
+        "pageName": "CART",
+        "fulfillmentType": "Fulfillment_Type_Liverpool",
+        "zipCode": "09810",
+        "country": "MX",
+        "edd_count": 6
+      },
+      "warning_count": 6,
+      "warnings": [
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "offerId": "1113364872",
+            "productType": "BT",
+            "qty": 1,
+            "sku": "1195566212"
+          },
+          "timestamp": "2026-06-06T14:45:02.570361626Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "qty": 1,
+            "sku": "1195566204",
+            "offerId": "1113364871",
+            "productType": "BT"
+          },
+          "timestamp": "2026-06-06T14:45:02.570439606Z"
+        },
+        {
+          "event": "validation.edd.offerIdForbidden",
+          "payload": {
+            "productType": "BT",
+            "offerId": "1113364874",
+            "qty": 1,
+            "sku": "1195566182"
+          },
+          "timestamp": "2026-06-06T14:45:02.570451106Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1195566212_1113364872"
+          },
+          "timestamp": "2026-06-06T14:45:02.570457956Z"
+        },
+        {
+          "event": "validation.edd.duplicateSkuAndOfferId",
+          "payload": {
+            "key": "1195566204_1113364871"
+          },
+          "timestamp": "2026-06-06T14:45:02.570463036Z"
+        }
+      ]
+    }
+  ]
+}
